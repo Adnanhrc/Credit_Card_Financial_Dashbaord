@@ -1,5 +1,6 @@
 📊 Credit Card Financial Dashboard
- An end-to-end data analysis project using SQL & Power BI to generate actionable financial insights from credit card data.
+
+🚀 “Built an end-to-end financial dashboard analyzing 650K+ transactions generating 56M revenue insights”
  
 ## 🚀 Project Highlights
 - 📊 Analyzed 650K+ transactions
