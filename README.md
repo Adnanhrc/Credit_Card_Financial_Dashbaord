@@ -1,115 +1,175 @@
-📊 Credit Card Financial Dashboard
+# 💳 Credit Card Financial Dashboard
 
-🚀 “Built an end-to-end financial dashboard analyzing 650K+ transactions generating 56M revenue insights”
- 
-## 🚀 Project Highlights
-- 📊 Analyzed 650K+ transactions
-- 💰 Generated insights on 56M+ revenue
-- 👥 Segmented customers by age, income, and behavior
-- 📈 Built interactive Power BI dashboard
-- 🧠 Delivered actionable business recommendations
+## 📌 Overview
 
-- 
-##🚀 Project Overview
+This project is an end-to-end **Financial Analytics Dashboard** built using **SQL (PostgreSQL) and Power BI** to analyze credit card transactions and customer behavior.
 
-This project focuses on analyzing credit card transactions and customer behavior using SQL and Power BI.
+It processes **650K+ transactions** and delivers insights on **56M+ revenue**, helping financial institutions make **data-driven strategic decisions**.
 
-The goal is to build an interactive financial dashboard that provides insights into revenue, customer segments, and spending patterns to support data-driven decision-making.
+---
 
-##🎯 Business Objective
+## 🚀 Key Features
 
-To help financial institutions:
+* Large-scale transaction analysis (**650K+ records**)
+* Revenue, interest, and income tracking
+* Customer segmentation (age, income, education, job)
+* Transaction behavior analysis (Swipe / Chip / Online)
+* Regional and demographic insights
+* Quarterly and weekly trend analysis
+* Interactive Power BI dashboards (Customer + Transaction view)
 
-Identify high-value customers
-Analyze spending behavior
-Track revenue trends
-Improve business strategies and decision-making
-🛠️ Tools & Technologies
-SQL (PostgreSQL) – Data extraction & transformation
-Power BI – Data visualization & dashboard
-DAX – KPI calculations
-Excel / CSV – Dataset
-🗂️ Dataset Description
+---
 
-The project uses multiple datasets:
+## 📊 Dashboard Insights
 
-Customer Data
-Credit Card Transaction Data
-Additional weekly data (Week 53)
+* 💰 Total Revenue: **56.52M**
+* 💳 Total Interest: **12M**
+* 📊 Transactions: **667K**
+* 👥 Customer Income: **588M**
 
-⚠️ Dataset is included for learning purposes.
+📌 Key observations:
 
-🧠 Data Processing (SQL)
-Created structured tables:
-cc_detail (transaction data)
-cust_detail (customer data)
-Imported CSV data using SQL COPY
-Handled date format issues using:
+* **Blue card category** contributes ~80% of total revenue
+* **Swipe transactions dominate (~36M)** compared to chip & online
+* **Top states:** Texas, New York, California
+* **Middle-age group (40–50)** generates highest revenue
+* **Business & white-collar customers** are top contributors
+* Bills and entertainment are major spending categories
+
+---
+
+## 📊 Dashboard Highlights
+
+### 1️⃣ Customer Report Dashboard
+
+* Revenue distribution by:
+
+  * Age group
+  * Income group
+  * Education level
+  * Marital status
+* Customer job-based revenue segmentation
+* Dependent-based analysis
+* Weekly revenue trend tracking
+
+---
+
+### 2️⃣ Transaction Report Dashboard
+
+* Revenue by:
+
+  * Card category (Blue, Silver, Gold, Platinum)
+  * Expenditure type (Bills, Entertainment, Fuel, etc.)
+  * Transaction method (Swipe, Chip, Online)
+* Quarterly revenue & transaction trends
+* Category-wise contribution analysis
+
+---
+
+## 📸 Dashboard Preview (Customer Report)
+
+<img width="1255" height="734" alt="image" src="https://github.com/user-attachments/assets/7e61b06f-3f1a-49eb-9539-92320a75d037" />
+
+
+---
+
+## 📸 Dashboard Preview (Transaction Report)
+
+<img width="1267" height="731" alt="image" src="https://github.com/user-attachments/assets/fd7cd61a-a06f-480d-9da2-04d3326e8280" />
+
+
+---
+
+## 🛠️ Tools & Technologies
+
+* SQL (PostgreSQL) – Data extraction & transformation
+* Power BI – Data visualization & dashboarding
+* DAX – KPI calculations
+* Excel / CSV – Dataset
+
+---
+
+## 🧠 Data Processing (SQL)
+
+* Created structured tables:
+
+  * `cc_detail` (transaction data)
+  * `cust_detail` (customer data)
+* Imported CSV files using `COPY`
+* Handled date formatting using:
+
+```sql
 SET datestyle TO 'ISO, DMY';
-📊 Dashboard Features
-🔹 Key KPIs
-Total Revenue
-Total Interest
-Transaction Count
-Customer Income
-🔹 Customer Analysis
-Revenue by:
-Age group
-Income group
-Education level
-Marital status
-Top contributing states
-Customer job segmentation
-🔹 Transaction Analysis
-Revenue by:
-Card category
-Expenditure type
-Transaction method (Swipe / Chip / Online)
-Quarterly trends
-Weekly revenue analysis
-📈 Key Insights
-💳 Blue card category contributes majority of revenue (~80%)
-👨‍💼 Business & white-collar customers generate highest income
-🌎 Top states: TX, NY, CA contribute most revenue
-📊 Middle-age group (30–50) drives highest transactions
-💰 Bills and entertainment are top spending categories
-💡 Swipe transactions dominate over online payments
-💡 Business Recommendations
-🎯 Focus marketing on high-income and mid-age customers
-💳 Promote premium cards (Gold/Platinum) for higher revenue
-🌍 Target high-performing regions (TX, NY, CA) for expansion
-📲 Improve online payment adoption
-📊 Create loyalty programs for top customer segments
-📂 Project Structure
-📁 Credit_Card_Financial_Dashboard
-│-- SQL Query.sql
-│-- customer.csv
-│-- credit_card.csv
-│-- cc_add.csv
-│-- cust_add.csv
-│-- Credit_Card_Customer_Report.pdf
-│-- Credit_Card_Transaction_Report.pdf
-│-- README.md
-▶️ How to Run the Project
-1️⃣ SQL Setup
-Create database
-Run table creation queries
-Import CSV files using COPY
-2️⃣ Power BI
-Load data into Power BI
-Create relationships
-Apply DAX measures
-Build dashboard visuals
-📌 Future Improvements
-Add real-time data pipeline
-Integrate machine learning models
-Deploy dashboard online (Power BI Service)
-👨‍💻 Author
+```
 
-Adnan
-Aspiring Data Analyst | SQL | Power BI | Python
+## 📥 How to Use
 
-⭐ If you like this project
+### 1️⃣ SQL Setup
 
-Give it a star ⭐ on GitHub!
+* Create database
+* Run table creation queries
+* Import CSV files using `COPY`
 
+### 2️⃣ Power BI
+
+* Load data into Power BI
+* Create relationships
+* Apply DAX measures
+* Build and explore dashboard visuals
+
+---
+
+## 📈 Business Value
+
+This dashboard helps financial institutions to:
+
+* Identify high-value customers
+* Understand spending behavior
+* Track revenue and transaction trends
+* Optimize marketing strategies
+* Improve payment channel adoption
+
+---
+
+## 💡 Business Recommendations
+
+* 🎯 Target **mid-age (40–50)** and high-income customers
+* 💳 Promote **premium card categories** (Gold/Platinum)
+* 🌍 Focus on high-performing regions (TX, NY, CA)
+* 📲 Increase adoption of **online transactions**
+* 🎁 Introduce loyalty programs for top segments
+
+---
+
+## 🔮 Future Improvements
+
+* Real-time data pipeline integration
+* Machine learning for customer segmentation
+* Fraud detection analytics
+* Deployment on **Power BI Service**
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to fork the repository and submit a pull request.
+
+---
+
+## 📬 Contact
+Adnan 
+LinkedIn: https://www.linkedin.com/in/adnanhrc/  
+Email: mohammadnan88@gmail.com
+
+---
+
+## 💡 Why This Project Matters
+
+* Demonstrates **end-to-end analytics workflow (SQL → BI)**
+* Handles **large-scale financial data**
+* Focuses on **real-world business insights**
+* Strong portfolio project for **banking & fintech roles**
+
+---
+
+⭐ If you found this project useful, consider giving it a star!
